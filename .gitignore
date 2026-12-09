@@ -130,3 +130,11 @@ out
 
 
 .vercel
+
+# Quasar generated files
+/.quasar/
+
+# Production build and browser test output
+/dist/
+/playwright-report/
+/test-results/

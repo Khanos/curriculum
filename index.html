@@ -1,86 +1,320 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="format-detection" content="telephone=no">
-    <meta name="msapplication-tap-highlight" content="no">
-    <meta name="viewport" content="width=device-width, initial-scale=1<% if (ctx.mode.cordova || ctx.mode.capacitor) { %>, viewport-fit=cover<% } %>">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <!-- Primary Meta Tags -->
     <title>Epilef Rodriguez | Senior Software Engineer CV</title>
-    <meta name="title" content="Epilef Rodriguez | Senior Software Engineer CV">
-    <meta name="description" content="Professional experience, technical skills, and contact details for Epilef Rodriguez, a Senior Software Engineer based in Spain.">
+    <meta
+      name="description"
+      content="Professional experience, technical skills, and contact details for Epilef Rodriguez, a Senior Software Engineer based in Spain."
+    />
 
     <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Epilef Rodriguez | Senior Software Engineer CV">
-    <meta property="og:description" content="Professional experience, technical skills, and contact details for Epilef Rodriguez, a Senior Software Engineer based in Spain.">
-    <meta property="og:image" content="img/logo-v2.png">
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Epilef Rodriguez | Senior Software Engineer CV"
+    />
+    <meta
+      property="og:description"
+      content="Professional experience, technical skills, and contact details for Epilef Rodriguez, a Senior Software Engineer based in Spain."
+    />
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:title" content="Epilef Rodriguez | Senior Software Engineer CV">
-    <meta property="twitter:description" content="Professional experience, technical skills, and contact details for Epilef Rodriguez, a Senior Software Engineer based in Spain.">
-    <meta property="twitter:image" content="img/logo-v2.png">
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta
+      property="twitter:title"
+      content="Epilef Rodriguez | Senior Software Engineer CV"
+    />
+    <meta
+      property="twitter:description"
+      content="Professional experience, technical skills, and contact details for Epilef Rodriguez, a Senior Software Engineer based in Spain."
+    />
 
-    <link rel="apple-touch-icon" sizes="57x57" href="icons/apple-icon-57x57.png">
-    <link rel="apple-touch-icon" sizes="60x60" href="icons/apple-icon-60x60.png">
-    <link rel="apple-touch-icon" sizes="72x72" href="icons/apple-icon-72x72.png">
-    <link rel="apple-touch-icon" sizes="76x76" href="icons/apple-icon-76x76.png">
-    <link rel="apple-touch-icon" sizes="114x114" href="icons/apple-icon-114x114.png">
-    <link rel="apple-touch-icon" sizes="120x120" href="icons/apple-icon-120x120.png">
-    <link rel="apple-touch-icon" sizes="144x144" href="icons/apple-icon-144x144.png">
-    <link rel="apple-touch-icon" sizes="152x152" href="icons/apple-icon-152x152.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-icon-180x180.png">
-    <link rel="icon" type="image/png" sizes="192x192"  href="icons/android-icon-192x192.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="icons/favicon-96x96.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
-    <link rel="manifest" href="icons/manifest.json">
-    <meta name="msapplication-TileColor" content="#ffffff">
-    <meta name="msapplication-TileImage" content="icons/ms-icon-144x144.png">
-    <meta name="theme-color" content="#eaf0ee">
-    <link rel="icon" type="image/ico" href="favicon.ico">
-
-    <!-- Google Tag Manager -->
-    <script>
-      (function (w, d, s, l, i) {
-        w[l] = w[l] || [];
-        w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
-        var f = d.getElementsByTagName(s)[0],
-          j = d.createElement(s),
-          dl = l != 'dataLayer' ? '&l=' + l : '';
-        j.async = true;
-        j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
-        f.parentNode.insertBefore(j, f);
-      })(window, document, 'script', 'dataLayer', 'GTM-NL6LQGV');
-    </script>
-    <!-- End Google Tag Manager -->
+    <meta name="theme-color" content="#eaf0ee" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/icons/apple-icon-180x180.png" />
+    <link rel="stylesheet" href="/src/resume.css" />
   </head>
   <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript
-      ><iframe
-        src="https://www.googletagmanager.com/ns.html?id=GTM-NL6LQGV"
-        height="0"
-        width="0"
-        style="display: none; visibility: hidden"
-      ></iframe
-    ></noscript>
-    <!-- End Google Tag Manager (noscript) -->
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-Q1370RNL9M"
-    ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-      dataLayer.push(arguments);
-      }
-      gtag('js', new Date());
-      gtag('config', 'G-Q1370RNL9M');
-    </script>
-    <!-- quasar:entry-point -->
+    <div class="resume-shell">
+      <div class="resume-toolbar">
+        <a class="resume-skip" href="#resume">Skip to résumé</a>
+        <div class="resume-toolbar-label">Curriculum vitae</div>
+        <button class="resume-print" type="button" hidden>
+          Print / Save PDF
+        </button>
+      </div>
+
+      <main id="resume" class="resume-document" tabindex="-1">
+        <header class="resume-hero">
+          <div class="resume-identity">
+            <p class="resume-location">Bormujos, Andalusia, Spain</p>
+            <h1>Epilef Rodriguez</h1>
+            <p class="resume-title">Senior Software Engineer</p>
+          </div>
+          <address class="resume-contact">
+            <a href="mailto:epilef.rodriguez@gmail.com"
+              >epilef.rodriguez@gmail.com</a
+            >
+            <a href="https://www.linkedin.com/in/khanos/"
+              >linkedin.com/in/khanos</a
+            >
+            <a href="https://github.com/Khanos">github.com/Khanos</a>
+            <a href="https://www.epilef.app/">epilef.app</a>
+          </address>
+        </header>
+
+        <div class="resume-overview">
+          <section aria-labelledby="profile">
+            <h2 id="profile">Profile</h2>
+            <p class="resume-summary">
+              I'm a Senior Software Engineer with over a decade of experience
+              building scalable web applications, specializing in frontend
+              engineering with solid full-stack experience and a
+              product-oriented mindset. At Kenect, I contribute to a SaaS
+              platform serving over 10,000 dealerships across North America,
+              taking ownership of complex features and architectural decisions
+              using React and TypeScript. Previously, I led frontend delivery
+              across three financial services brands at Achieve and developed a
+              Node.js service that reduced marketing data processing time by
+              30%. I combine strong engineering fundamentals with AI-assisted
+              development, multi-agent workflows, context engineering, and
+              specification-driven development to solve complex problems,
+              accelerate delivery, and build reliable, maintainable software
+              that delivers meaningful business value.
+            </p>
+          </section>
+          <section aria-labelledby="skills">
+            <h2 id="skills">Technical skills</h2>
+            <dl class="resume-skills">
+              <div>
+                <dt>Frontend</dt>
+                <dd>React, TypeScript, JavaScript, Next.js, Vue.js, Redux</dd>
+              </div>
+              <div>
+                <dt>Backend</dt>
+                <dd>Node.js, Express, REST, GraphQL, PostgreSQL, MongoDB</dd>
+              </div>
+              <div>
+                <dt>Delivery</dt>
+                <dd>Jest, Playwright, Docker, CI/CD</dd>
+              </div>
+            </dl>
+          </section>
+        </div>
+
+        <section class="resume-section" aria-labelledby="experience">
+          <h2 id="experience">Professional experience</h2>
+          <article class="resume-role resume-current">
+            <p class="resume-date">Oct 2024 - Present</p>
+            <div class="resume-role-content">
+              <h3>Full-Stack Software Engineer</h3>
+              <p class="resume-company">
+                Kenect <span>· Contract through Jobsity</span>
+              </p>
+              <ul>
+                <li>
+                  Build React and TypeScript frontends for Kenect’s core sales
+                  and service applications on a platform used by
+                  <a href="https://www.kenect.com/company/about-us"
+                    >10,000+ dealerships</a
+                  >
+                  across North America.
+                </li>
+                <li>
+                  Develop SMS, email, and voice campaign workflows, integrate
+                  REST APIs, and contribute to frontend architecture, testing,
+                  and performance.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="resume-role">
+            <p class="resume-date">2024</p>
+            <div class="resume-role-content">
+              <h3>Tech Lead</h3>
+              <p class="resume-company">Achieve</p>
+              <ul>
+                <li>
+                  Led frontend delivery across Achieve, Freedom Debt Relief, and
+                  Bills.com, building shared components with Next.js, React,
+                  GraphQL, and Contentful.
+                </li>
+                <li>
+                  Improved engineering workflows and release quality through
+                  shared frontend standards and automated testing with Jest.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="resume-role">
+            <p class="resume-date">2022 - 2023</p>
+            <div class="resume-role-content">
+              <h3>Software Engineer</h3>
+              <p class="resume-company">Mercado Libre</p>
+              <p>
+                Refined MercadoShops storefront templates and purchase flows
+                with React and Redux. Used metrics to guide UX improvements and
+                supported testing and production releases.
+              </p>
+            </div>
+          </article>
+          <article class="resume-role">
+            <p class="resume-date">2022</p>
+            <div class="resume-role-content">
+              <h3>Full-Stack Engineer</h3>
+              <p class="resume-company">CENORA</p>
+              <p>
+                Built content extraction for automated publishing and developed
+                frontend, backend, and data features for the Microsites
+                platform.
+              </p>
+            </div>
+          </article>
+          <article class="resume-role">
+            <p class="resume-date">2021 - 2022</p>
+            <div class="resume-role-content">
+              <h3>Frontend Developer</h3>
+              <p class="resume-company">ITPex Studio</p>
+              <p>
+                Led frontend development for DerfDice, building responsive
+                Vue.js interfaces and integrating Node.js services for tabletop
+                content generation.
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <div class="resume-continuation">
+          <section class="resume-section" aria-labelledby="earlier-experience">
+            <h2 id="earlier-experience">Earlier experience</h2>
+            <article class="resume-role">
+              <p class="resume-date">2020 - 2021</p>
+              <div class="resume-role-content">
+                <h3>Full-Stack Developer</h3>
+                <p class="resume-company">
+                  Calvary Robotics <span>· Now part of Invio Automation</span>
+                </p>
+                <p>
+                  Automated internal ordering and operations workflows with
+                  ASP.NET, JavaScript, and SQL Server.
+                </p>
+              </div>
+            </article>
+            <article class="resume-role">
+              <p class="resume-date">2017 - 2021</p>
+              <div class="resume-role-content">
+                <h3>Full-Stack Engineer</h3>
+                <p class="resume-company">Look At Me Ventures</p>
+                <p>
+                  Built a Node.js and Express service that aggregated
+                  advertising data from multiple channels and reduced processing
+                  time by 30%. Developed dashboards for campaign KPIs.
+                </p>
+              </div>
+            </article>
+            <article class="resume-role">
+              <p class="resume-date">2016</p>
+              <div class="resume-role-content">
+                <h3>Full-Stack Engineer</h3>
+                <p class="resume-company">MediaTrax</p>
+                <p>
+                  Implemented Google Ads OAuth and integrated LDAP-based
+                  identity management with Okta for marketing analytics tools.
+                </p>
+              </div>
+            </article>
+            <article class="resume-role">
+              <p class="resume-date">2016</p>
+              <div class="resume-role-content">
+                <h3>Frontend &amp; Full-Stack Development</h3>
+                <p class="resume-company">MobyDev and ZuliaTec</p>
+                <p>
+                  Contributed to Angular and Django applications and a React
+                  subscription storefront at MobyDev. Built an e-learning
+                  prototype at ZuliaTec.
+                </p>
+              </div>
+            </article>
+            <article class="resume-role">
+              <p class="resume-date">2012 - 2016</p>
+              <div class="resume-role-content">
+                <h3>Software Engineering, Analysis &amp; Architecture</h3>
+                <p class="resume-company">
+                  Guardián del Alba <span>· PDVSA Industrial</span>
+                </p>
+                <p>
+                  Built a Python and PostgreSQL calculation engine for
+                  reliability forecasts and Monte Carlo simulations. Contributed
+                  to requirements analysis, architecture, and release planning.
+                </p>
+              </div>
+            </article>
+            <article class="resume-role">
+              <p class="resume-date">2008 - 2012</p>
+              <div class="resume-role-content">
+                <h3>Early development &amp; technical support</h3>
+                <p>
+                  Software engineering at IPAS Estadal (2012), an IT internship
+                  at CNE Regional (2011), and technical support at Universidad
+                  de los Andes (2008).
+                </p>
+              </div>
+            </article>
+          </section>
+
+          <div class="resume-credentials">
+            <section aria-labelledby="education">
+              <h2 id="education">Education</h2>
+              <ul class="resume-credential-list">
+                <li>
+                  <strong>Information Technology Engineering</strong
+                  ><span>UPTM, Mérida · 2016</span>
+                </li>
+                <li>
+                  <strong>Computer Science Technician</strong
+                  ><span
+                    >Instituto Tecnológico Dr. Cristóbal Mendoza · 2012</span
+                  >
+                </li>
+              </ul>
+            </section>
+            <section aria-labelledby="certifications">
+              <h2 id="certifications">Selected certifications</h2>
+              <ul class="resume-credential-list">
+                <li>
+                  <a
+                    href="https://www.freecodecamp.org/certification/khanos/back-end-development-and-apis"
+                    >Back End Development and APIs</a
+                  >
+                  <span>freeCodeCamp · 2019</span>
+                </li>
+                <li>
+                  <a
+                    href="https://www.freecodecamp.org/certification/khanos/javascript-algorithms-and-data-structures"
+                    >JavaScript Algorithms and Data Structures</a
+                  >
+                  <span>freeCodeCamp · 2019</span>
+                </li>
+              </ul>
+            </section>
+            <section aria-labelledby="languages">
+              <h2 id="languages">Languages</h2>
+              <ul class="resume-credential-list resume-languages">
+                <li><strong>Spanish</strong><span>Native</span></li>
+                <li>
+                  <strong>English</strong
+                  ><span>Limited working proficiency</span>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="/src/print.js"></script>
   </body>
 </html>
