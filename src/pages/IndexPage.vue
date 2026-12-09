@@ -27,10 +27,10 @@
         <section aria-labelledby="profile">
           <h2 id="profile">Profile</h2>
           <p class="resume-summary">
-            I build web products with React, TypeScript, and Node.js and lead frontend
-            delivery for distributed teams. My experience spans over a decade across
-            SaaS, fintech, and e-commerce. I led landing-page development that increased
-            conversions by 15% on pages serving more than 1 million daily users.
+            I’m a senior full-stack engineer with over a decade of experience building
+            web products. At Kenect, I develop React and TypeScript frontends for a sales
+            and service platform used by 10,000+ dealerships across North America.
+            I’ve also led landing-page development that increased conversions by 15%.
           </p>
         </section>
         <section aria-labelledby="skills">
