@@ -2,7 +2,7 @@
   <div class="resume-shell">
     <div class="resume-toolbar">
       <a class="resume-skip" href="#resume" @click.prevent="focusResume">Skip to résumé</a>
-      <div class="resume-toolbar-label">Curriculum vitae</div>
+      <a class="resume-toolbar-label" href="./Epilef-Rodriguez-Application-CV.html">Application CV</a>
       <button class="resume-print" type="button" @click="printResume">
         Print / Save PDF
       </button>
