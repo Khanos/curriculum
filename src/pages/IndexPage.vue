@@ -51,8 +51,8 @@
             <h3>Full-Stack Software Engineer</h3>
             <p class="resume-company">Kenect <span>· Contract through Jobsity</span></p>
             <ul>
-              <li>Build SMS, email, and voice campaign features for Kenect’s customer communication platform using React, TypeScript, Node.js, and REST APIs.</li>
-              <li>Contribute to frontend architecture, performance, automated testing, and code reviews alongside distributed product, design, and engineering teams.</li>
+              <li>Build React and TypeScript frontends for Kenect’s core sales and service applications on a platform used by <a href="https://www.kenect.com/company/about-us">10,000+ dealerships</a> across North America.</li>
+              <li>Develop SMS, email, and voice campaign workflows, integrate REST APIs, and contribute to frontend architecture, testing, and performance.</li>
             </ul>
           </div>
         </article>
