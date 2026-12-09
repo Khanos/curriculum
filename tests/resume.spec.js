@@ -30,34 +30,91 @@ test.describe("résumé without JavaScript", () => {
   });
 });
 
-test("enables printing and generates a two-page A4 PDF", async ({ page }) => {
-  await page.addInitScript(() => {
-    window.print = () => document.body.setAttribute("data-print-requested", "");
+test.describe("language switching", () => {
+  test.use({ javaScriptEnabled: false, locale: "es-ES" });
+
+  test("defaults to English and switches between both languages", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 320, height: 720 });
+    await page.goto("/");
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
+    const englishUrl = await page
+      .locator('link[rel="canonical"]')
+      .getAttribute("href");
+    const spanishUrl = new URL("es/", englishUrl).href;
+    await expect(
+      page.locator('link[rel="alternate"][hreflang="es"]'),
+    ).toHaveAttribute("href", spanishUrl);
+
+    await page.keyboard.press("Tab");
+    const spanishLink = page.getByRole("link", { name: "Español" });
+    await page.keyboard.press("Tab");
+    await expect(spanishLink).toBeFocused();
+    await page.keyboard.press("Enter");
+
+    await expect(page).toHaveURL(/\/es\/$/);
+    await expect(page.locator("html")).toHaveAttribute("lang", "es");
+    await expect(
+      page.getByRole("heading", { name: "Experiencia profesional" }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: "Formación" }),
+    ).toBeVisible();
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      spanishUrl,
+    );
+    await expect(
+      page.locator('link[rel="alternate"][hreflang="x-default"]'),
+    ).toHaveAttribute("href", englishUrl);
+    expect(
+      await page.locator("html").evaluate((html) => html.scrollWidth),
+    ).toBeLessThanOrEqual(320);
+
+    await page.getByRole("link", { name: "English" }).click();
+    await expect(
+      page.getByRole("heading", { name: "Professional experience" }),
+    ).toBeVisible();
   });
-  await page.goto("./");
-
-  const printButton = page.getByRole("button", { name: "Print / Save PDF" });
-  await printButton.focus();
-  await page.keyboard.press("Enter");
-  await expect(page.locator("body")).toHaveAttribute(
-    "data-print-requested",
-    "",
-  );
-
-  await page.emulateMedia({ media: "print" });
-  await expect(printButton).toBeHidden();
-
-  const pdf = await PDFDocument.load(
-    await page.pdf({ preferCSSPageSize: true }),
-  );
-  expect(pdf.getPageCount()).toBe(2);
-
-  for (const pdfPage of pdf.getPages()) {
-    const { width, height } = pdfPage.getSize();
-    expect(Math.abs(width - 595.28)).toBeLessThan(2);
-    expect(Math.abs(height - 841.89)).toBeLessThan(2);
-  }
 });
+
+for (const { language, path, printLabel } of [
+  { language: "English", path: "/", printLabel: "Print / Save PDF" },
+  { language: "Spanish", path: "/es/", printLabel: "Imprimir / Guardar PDF" },
+]) {
+  test(`enables printing and generates a two-page A4 PDF in ${language}`, async ({
+    page,
+  }) => {
+    await page.addInitScript(() => {
+      window.print = () =>
+        document.body.setAttribute("data-print-requested", "");
+    });
+    await page.goto(path);
+
+    const printButton = page.getByRole("button", { name: printLabel });
+    await printButton.focus();
+    await page.keyboard.press("Enter");
+    await expect(page.locator("body")).toHaveAttribute(
+      "data-print-requested",
+      "",
+    );
+
+    await page.emulateMedia({ media: "print" });
+    await expect(printButton).toBeHidden();
+
+    const pdf = await PDFDocument.load(
+      await page.pdf({ preferCSSPageSize: true }),
+    );
+    expect(pdf.getPageCount()).toBe(2);
+
+    for (const pdfPage of pdf.getPages()) {
+      const { width, height } = pdfPage.getSize();
+      expect(Math.abs(width - 595.28)).toBeLessThan(2);
+      expect(Math.abs(height - 841.89)).toBeLessThan(2);
+    }
+  });
+}
 
 test("keeps content within a small mobile viewport", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 720 });
@@ -105,7 +162,7 @@ test("loads the deployed assets and provides share metadata", async ({
 
   const stylesheet = page.locator('link[rel="stylesheet"]');
   const assetUrl = new URL(await stylesheet.getAttribute("href"), page.url());
-  expect(assetUrl.pathname).toMatch(/^\/assets\/index-[\w-]+\.css$/);
+  expect(assetUrl.pathname).toMatch(/^\/assets\/[\w-]+-[\w-]+\.css$/);
   const asset = await page.request.get(assetUrl.href);
   expect(asset.ok()).toBe(true);
   expect(asset.headers()["content-type"]).toContain("text/css");

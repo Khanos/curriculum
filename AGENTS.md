@@ -4,7 +4,7 @@ This repository publishes Epilef Rodriguez’s résumé as a static site. Work o
 
 ## Source files
 
-- `index.html` is the source of truth for résumé content and page markup. Preserve approved wording, dates, claims, and links unless the task calls for changing them.
+- `index.html` is the English résumé and default page. Keep `es/index.html` aligned with it when updating résumé facts, dates, or shared markup. Preserve approved wording and links unless the task calls for changing them.
 - `src/resume.css` controls the responsive layout and A4 printing. Keep the two-page print layout and avoid splitting individual experience entries across pages.
 - `src/print.js` enables the Print / Save PDF button. Keep the résumé and its links usable with JavaScript disabled, including the native skip link.
 - `public/404.html` is the custom error page Vercel serves for unmatched paths.

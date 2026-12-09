@@ -32,6 +32,7 @@ body {
 
 .resume-toolbar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
@@ -60,11 +61,19 @@ body {
   transform: none;
 }
 
-.resume-print {
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-inline-start: auto;
+}
+
+.resume-print,
+.resume-language {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  box-sizing: border-box;
   min-height: 44px;
   padding: 8px 15px;
   border: 1px solid #afc8c0;
@@ -81,7 +90,12 @@ body {
   display: none;
 }
 
-.resume-print:hover {
+.resume-language {
+  text-decoration: none;
+}
+
+.resume-print:hover,
+.resume-language:hover {
   background: #e0eee8;
 }
 

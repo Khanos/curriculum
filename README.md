@@ -1,6 +1,6 @@
 # Curriculum vitae
 
-The résumé lives in `index.html`. Edit `src/resume.css` to change the screen or A4 print layout.
+The résumé defaults to English at `/` (`index.html)). The Spanish version is at `/es/` (`es/index.html)). Both pages share the screen and A4 print styles in `src/resume.css`.
 
 | Location                           | Purpose                                            |
 | ---------------------------------- | -------------------------------------------------- |
