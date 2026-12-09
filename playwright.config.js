@@ -9,8 +9,7 @@ export default defineConfig({
     browserName: "chromium",
   },
   webServer: {
-    command: "npm start",
-    env: { HOST: "127.0.0.1", PORT: "4173" },
+    command: "npm start -- --host 127.0.0.1 --port 4173 --strictPort",
     url: origin,
   },
 });

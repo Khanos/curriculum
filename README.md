@@ -2,6 +2,14 @@
 
 The résumé lives in `index.html`. Edit `src/resume.css` to change the screen or A4 print layout.
 
+| Location                           | Purpose                                            |
+| ---------------------------------- | -------------------------------------------------- |
+| `index.html` and `public/404.html` | Résumé and error page                              |
+| `src/`                             | Browser CSS and print control                      |
+| `public/`                          | Icons and social preview image copied to the build |
+| `tests/`                           | Chromium browser checks                            |
+| `vite.config.js` and `vercel.json` | Static build and deployment settings               |
+
 ## Development
 
 ```bash
@@ -25,4 +33,4 @@ npm run build
 npm start
 ```
 
-GitHub Pages publishes `dist/`. The workflow supplies the Pages base path and public URL. Set `SITE_URL` to the canonical HTTPS URL when building for another host. Set `PAGES_BASE_PATH` when the host serves the résumé from a subdirectory.
+Vercel builds the site with the Vite preset and serves `dist/`. The canonical URL defaults to `https://cv.epilef.app/`. Set `SITE_URL` to an absolute HTTPS URL when using a different production domain. GitHub Actions runs lint and the browser suite.

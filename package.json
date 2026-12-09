@@ -6,15 +6,12 @@
   "author": "Epilef Rodriguez <epilef.rodriguez@gmail.com>",
   "private": true,
   "scripts": {
-    "start": "node server.js",
+    "start": "vite preview",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
     "format": "prettier --write . --ignore-path .gitignore",
     "test": "npm run build && playwright test"
-  },
-  "dependencies": {
-    "express": "^5.3.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

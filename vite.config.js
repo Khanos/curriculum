@@ -1,22 +1,13 @@
-import { resolve } from "node:path";
 import { defineConfig } from "vite";
 
-const siteUrl = new URL(
-  process.env.SITE_URL || "https://khanos.github.io/curriculum/",
-);
+const siteUrl = new URL(process.env.SITE_URL || "https://cv.epilef.app/");
 siteUrl.pathname = siteUrl.pathname.replace(/\/*$/, "/");
 const imageUrl = new URL("img/logo-v2.png", siteUrl).href;
 
 export default defineConfig({
-  base: process.env.PAGES_BASE_PATH || "/",
+  appType: "mpa",
   build: {
     modulePreload: false,
-    rolldownOptions: {
-      input: [
-        resolve(import.meta.dirname, "index.html"),
-        resolve(import.meta.dirname, "404.html"),
-      ],
-    },
   },
   plugins: [
     {
