@@ -13,7 +13,7 @@
         <div class="resume-identity">
           <p class="resume-location">Bormujos, Andalusia, Spain</p>
           <h1>Epilef Rodriguez</h1>
-          <p class="resume-title">Senior Full-Stack Engineer</p>
+          <p class="resume-title">Senior Software Engineer</p>
         </div>
         <address class="resume-contact">
           <a href="mailto:epilef.rodriguez@gmail.com">epilef.rodriguez@gmail.com</a>
@@ -27,10 +27,15 @@
         <section aria-labelledby="profile">
           <h2 id="profile">Profile</h2>
           <p class="resume-summary">
-            I’m a senior full-stack engineer with over a decade of experience building
-            web products. At Kenect, I develop React and TypeScript frontends for a sales
-            and service platform used by 10,000+ dealerships across North America.
-            I’ve also led landing-page development that increased conversions by 15%.
+            I'm a Senior Software Engineer with over a decade of experience building scalable web applications,
+            specializing in frontend engineering with solid full-stack experience and a product-oriented mindset.
+            At Kenect, I contribute to a SaaS platform serving over 10,000 dealerships across North America,
+            taking ownership of complex features and architectural decisions using React and TypeScript.
+            Previously, I led frontend delivery across three financial services brands at Achieve and developed a
+            Node.js service that reduced marketing data processing time by 30%.
+            I combine strong engineering fundamentals with AI-assisted development, multi-agent workflows, context
+            engineering, and specification-driven development to solve complex problems, accelerate delivery, and
+            build reliable, maintainable software that delivers meaningful business value.
           </p>
         </section>
         <section aria-labelledby="skills">
@@ -94,7 +99,6 @@
       </section>
 
       <div class="resume-continuation">
-        <p class="resume-print-heading" aria-hidden="true">Epilef Rodriguez <span>Senior Full-Stack Engineer</span></p>
         <section class="resume-section" aria-labelledby="earlier-experience">
           <h2 id="earlier-experience">Earlier experience</h2>
           <article class="resume-role">
