@@ -1,41 +1,27 @@
 # epilef.curriculum (curriculum)
 
-My personal curriculum
+My personal curriculum.
 
 ## Install the dependencies
+
 ```bash
-yarn
-# or
-npm install
+nvm install
+npm ci
 ```
 
-### Start the app in development mode (hot-code reloading, error reporting, etc.)
-```bash
-quasar dev
-```
+## Development
 
-
-### Lint the files
 ```bash
-yarn lint
-# or
+npm run dev
 npm run lint
-```
-
-
-### Format the files
-```bash
-yarn format
-# or
 npm run format
 ```
 
+## Production
 
-
-### Build the app for production
 ```bash
-quasar build
+npm run build
+npm start
 ```
 
-### Customize the configuration
-See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-js).
+See the [Quasar CLI configuration guide](https://quasar.dev/quasar-cli-vite/quasar-config-file/).

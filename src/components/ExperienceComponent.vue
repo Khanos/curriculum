@@ -24,7 +24,7 @@
 import { defineComponent, onBeforeMount } from 'vue';
 import { storeToRefs } from 'pinia';
 import ExperienceEntry from './ExperienceEntry.vue';
-import { useExperienceStore } from 'src/stores/ExperienceStore';
+import { useExperienceStore } from '@/stores/ExperienceStore';
 export default defineComponent({
   name: 'ExperienceComponent',
   components: {

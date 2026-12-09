@@ -129,5 +129,4 @@ out
 .pnp.*
 
 
-package-lock.json
 .vercel

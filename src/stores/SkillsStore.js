@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia';
-import Skills from 'src/data/skills';
+import Skills from '@/data/skills';
 
 export const useSkillsStore = defineStore('skills', {
   state: () => ({

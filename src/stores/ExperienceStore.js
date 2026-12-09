@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia';
-import experience from 'src/data/experience';
+import experience from '@/data/experience';
 
 export const useExperienceStore = defineStore('experience', {
   state: () => ({

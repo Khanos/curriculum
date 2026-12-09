@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia';
-import training from 'src/data/training';
+import training from '@/data/training';
 
 export const useTrainingStore = defineStore('training', {
   state: () => ({

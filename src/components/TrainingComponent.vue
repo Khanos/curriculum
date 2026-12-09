@@ -22,7 +22,7 @@
 import { defineComponent, onBeforeMount } from 'vue';
 import { storeToRefs } from 'pinia';
 import TrainingEntry from './TrainingEntry.vue';
-import { useTrainingStore } from 'src/stores/TrainingStore';
+import { useTrainingStore } from '@/stores/TrainingStore';
 export default defineComponent({
   name: 'TrainingComponent',
   components: {
