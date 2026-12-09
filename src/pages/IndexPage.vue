@@ -27,10 +27,10 @@
         <section aria-labelledby="profile">
           <h2 id="profile">Profile</h2>
           <p class="resume-summary">
-            Over a decade building software for SaaS, financial services, and e-commerce.
-            I build React interfaces and Node.js services and lead frontend delivery
-            for distributed teams. Led landing-page work that increased conversions
-            by 15% on pages serving over 1 million daily users.
+            I build web products with React, TypeScript, and Node.js and lead frontend
+            delivery for distributed teams. My experience spans over a decade across
+            SaaS, fintech, and e-commerce. I led landing-page development that increased
+            conversions by 15% on pages serving more than 1 million daily users.
           </p>
         </section>
         <section aria-labelledby="skills">
