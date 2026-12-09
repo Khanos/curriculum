@@ -1,41 +1,36 @@
-# epilef.curriculum (curriculum)
+# Curriculum vitae
 
-My personal curriculum
+The résumé defaults to English at `/` (`index.html)). The Spanish version is at `/es/` (`es/index.html)). Both pages share the screen and A4 print styles in `src/resume.css`.
 
-## Install the dependencies
+| Location                           | Purpose                                            |
+| ---------------------------------- | -------------------------------------------------- |
+| `index.html` and `public/404.html` | Résumé and error page                              |
+| `src/`                             | Browser CSS and print control                      |
+| `public/`                          | Icons and social preview image copied to the build |
+| `tests/`                           | Chromium browser checks                            |
+| `vite.config.js` and `vercel.json` | Static build and deployment settings               |
+
+## Development
+
 ```bash
-yarn
-# or
-npm install
+nvm install
+npm ci
+npm run dev
 ```
 
-### Start the app in development mode (hot-code reloading, error reporting, etc.)
-```bash
-quasar dev
-```
+## Verification
 
-
-### Lint the files
 ```bash
-yarn lint
-# or
+npx playwright install --with-deps chromium
 npm run lint
+npm test
 ```
 
+## Production
 
-### Format the files
 ```bash
-yarn format
-# or
-npm run format
+npm run build
+npm start
 ```
 
-
-
-### Build the app for production
-```bash
-quasar build
-```
-
-### Customize the configuration
-See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-js).
+Vercel builds the site with the Vite preset and serves `dist/`. The canonical URL defaults to `https://cv.epilef.app/`. Set `SITE_URL` to an absolute HTTPS URL when using a different production domain. GitHub Actions runs lint and the browser suite.
