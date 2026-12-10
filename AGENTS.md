@@ -13,7 +13,24 @@ This repository publishes Epilef Rodriguez’s résumé as a static site. Work o
 ## Development and verification
 
 - Use the Node version in `.nvmrc` and install with `npm ci`. Keep `package-lock.json` in sync with dependency changes.
-- Use `npm run dev` for local preview and `npm run lint` for linting.
+- Start the local preview with `npm run dev -- --host 127.0.0.1 --port <port> --strictPort`.
+- Run `bash factory/checks.sh` to install dependencies, lint, build, and run the Playwright suite.
 - Run `npx playwright install --with-deps chromium` if Chromium or its system dependencies are missing, then run `npm test`. The suite builds the site and checks rendering without JavaScript, keyboard navigation, the 320px layout, two-page A4 PDF output, and 404 routing.
 - For changes to domain or metadata handling, verify the generated HTML in `dist/`. The canonical URL defaults to `https://cv.epilef.app/` and can be overridden with `SITE_URL`.
 - Keep generated files in `dist/`, `.quasar/`, `playwright-report/`, and `test-results/` out of new commits. Make changes in the source files above.
+
+## Software factory
+
+From the repository root in Codex, use `$factory run <issue>` for an issue
+labeled `factory`. Jobs progress through intake, spec, build, gate, review and
+approval, with a pull request for work that reaches review. Approved pull
+requests wait for human merge by default. Checks run via `factory/checks.sh`.
+
+Job state lives in the ignored `factory/jobs/` directory and is written by
+`factory/bin/job`. Serve the dashboard with
+`python3 -m http.server --bind 127.0.0.1 --directory factory 8000` and open
+http://localhost:8000/dashboard.html.
+
+Each job has its own checkout in the ignored `.worktrees/<job-id>` directory.
+Exclude `.worktrees/` from tools that scan the repository without respecting
+`.gitignore`.
